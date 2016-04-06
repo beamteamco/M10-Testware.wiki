@@ -1,5 +1,3 @@
-# DIC Setup
-
 The _M10-Testware_ supports DIC imaging with up to 4 cameras simultaneously. The imaging frequency and saving options are user defined within the software, but some external setup is needed before DIC can be used. The included DIC imaging controller supports Basler GigE and USB cameras. Setting up the DIC involves modifying the included `M10_Imaging_Controller_config.txt` file. This file specifies both the type of camera and serial number to identify it. The file is outlined with the following example:
 
     cameraL1_type=GigE
